@@ -1,0 +1,1 @@
+SharpClean was created at Badger-Technologies by Austin Herman, Joey Harisson, Brent Honaker, and Jair Ramirez
